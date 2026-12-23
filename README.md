@@ -24,7 +24,7 @@
 
 ## 安装与产物
 
-当前 SDK 包：`wx-wifi-prov-0.3.0.tgz`。
+当前 SDK 包：`wx-wifi-prov-0.3.0.tgz`，从 [Releases](https://github.com/windstear/wx-wifi-prov/releases/tag/v0.3.0) 下载。
 
 ```bash
 npm install ./wx-wifi-prov-0.3.0.tgz
