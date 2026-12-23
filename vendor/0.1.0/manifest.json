@@ -1,0 +1,10 @@
+{
+  "name": "sec2-rust",
+  "version": "0.1.0",
+  "abi": 1,
+  "security": 2,
+  "patch": 1,
+  "file": "esp_prov.wasm",
+  "bytes": 214825,
+  "sha256": "cec2b73def6de8f85560afca14a1bf4bd657afed2dbc9f2580e9ebc32caea63f"
+}
